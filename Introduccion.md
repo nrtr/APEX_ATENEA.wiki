@@ -18,7 +18,7 @@ Instalar un conjunto de datos de muestra
 Aprenda a crear tablas de búsqueda
 Aprenda a crear una página para listar todos los productos
 Aprende a administrar los productos
-{Nota: este laboratorio asume que está utilizando Oracle APEX 23.1.}
+
 
 laboratorios
 Tabla 1: Lista de laboratorios en el taller de aplicación del carrito de compras
