@@ -20,5 +20,3 @@ Aprenda a crear una página para listar todos los productos
 Aprende a administrar los productos
 
 
-laboratorios
-Tabla 1: Lista de laboratorios en el taller de aplicación del carrito de compras
