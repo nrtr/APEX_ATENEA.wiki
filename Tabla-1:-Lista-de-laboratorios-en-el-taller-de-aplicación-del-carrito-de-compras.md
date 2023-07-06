@@ -2,8 +2,8 @@
 <body>
 <!--StartFragment-->
 
-1 | Install a Sample Dataset | 5 min
 -- | -- | --
+1 | Install a Sample Dataset | 5 min
 2 | Add Columns to the Products Table | 10 min
 3 | Create Database Objects | 5 min
 4 | Create the Application | 15 min
