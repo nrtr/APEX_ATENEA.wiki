@@ -13,12 +13,12 @@ N | Actividad Preconfiguradas | min
 
 N | Actividad | min
 -- | -- | --
-1 | Install a Sample Dataset | 5 min
-2 | Add Columns to the Products Table | 10 min
-3 | Create Database Objects | 5 min
-4 | Create the Application | 15 min
-5 | Create the Order Page | 15 min
-6 | Create the Shopping Cart Page | 20 min
-7 | Create the Add to Cart Page | 20 min
-8 | Improve the Products Page | 20 min
-9 | Improve the Application | 20 min
+1 | Instalar a Sample Dataset | 15 min
+2 | Adicionar  Columnas en la Tabla Products | 10 min
+3 | Crear Database Objects | 5 min
+4 | Crear the Application | 15 min
+5 | Crear the Order Page | 15 min
+6 | Crear the Shopping Cart Page | 20 min
+7 | Crear the Add to Cart Page | 20 min
+8 | Mejorar Products Page | 20 min
+9 | Mejorar Application | 20 min
