@@ -1,24 +1,22 @@
-<html>
-<body>
-<!--StartFragment-->
+En este taller, creará una aplicación de carrito de compras que le permita administrar productos, clientes y tiendas. La aplicación tendrá dos roles de aplicación:
+
+## **Administradores**
+Para gestionar los productos, clientes y tiendas.
+Acceder a un tablero para identificar los mejores productos 
+
+## **Clientes**
+Para revisar, agregar, eliminar o editar la cantidad de productos en el carrito de compras
+Para enviar pedidos
+
+Tiempo estimado del taller: 2 horas
+
+### **Objetivos**
+En este laboratorio, usted:
+
+Obtenga un entorno de desarrollo gratuito
+Instalar un conjunto de datos de muestra
+Aprenda a crear tablas de búsqueda
+Aprenda a crear una página para listar todos los productos
+Aprende a administrar los productos
 
 
-N | Actividad Preconfiguradas | min
--- | -- | --
-1 | Despliegue de Base de Datos Autonoma  | 7 min
-2 | Creacion de Workspace | 2 min
-3 | Usuarios requeridos | 5 min
-
-## **Actividades dentro del Taller**
-
-N | Actividad | min
--- | -- | --
-1 | Instalar a Sample Dataset | 15 min
-2 | Adicionar  Columnas en la Tabla Products | 10 min
-3 | Crear Database Objects | 5 min
-4 | Crear the Application | 15 min
-5 | Crear the Order Page | 15 min
-6 | Crear the Shopping Cart Page | 20 min
-7 | Crear the Add to Cart Page | 20 min
-8 | Mejorar Products Page | 20 min
-9 | Mejorar Application | 20 min
