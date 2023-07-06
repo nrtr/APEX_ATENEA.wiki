@@ -2,6 +2,7 @@
 <body>
 <!--StartFragment-->
 
+1 | Install a Sample Dataset | 5 min
 -- | -- | --
 1 | Install a Sample Dataset | 5 min
 2 | Add Columns to the Products Table | 10 min
